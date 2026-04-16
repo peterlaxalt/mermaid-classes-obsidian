@@ -1,0 +1,222 @@
+.umami-mermaid-view {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+.umami-mermaid-actions {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  display: flex;
+  gap: 4px;
+}
+
+.umami-mermaid-preview {
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  box-sizing: border-box;
+  padding: 0;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+}
+
+.umami-mermaid-toolbar {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  z-index: 10;
+  display: flex;
+  gap: 4px;
+}
+
+.umami-mermaid-namespace-panel {
+  position: absolute;
+  left: 8px;
+  bottom: 8px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 250px;
+  max-height: min(40%, 320px);
+  overflow: hidden;
+  padding: 6px 8px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: color-mix(in srgb, var(--background-primary) 92%, transparent);
+  backdrop-filter: blur(8px);
+  font-size: 12px;
+  line-height: 1.2;
+}
+
+.umami-mermaid-namespace-panel.is-hidden {
+  display: none;
+}
+
+.umami-mermaid-namespace-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  color: var(--text-muted);
+  text-transform: lowercase;
+}
+
+.umami-mermaid-namespace-panel-controls {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.umami-mermaid-namespace-panel-button {
+  border: 0;
+  background: transparent;
+  color: var(--text-accent);
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  padding: 0;
+  text-transform: lowercase;
+  text-decoration: none;
+}
+
+.umami-mermaid-namespace-panel-button:hover {
+  color: var(--text-accent-hover);
+}
+
+.umami-mermaid-namespace-list {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  overflow: auto;
+  min-width: 0;
+  padding-right: 2px;
+  flex: 1 1 auto;
+}
+
+.umami-mermaid-namespace-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--text-normal);
+  cursor: pointer;
+  min-width: 0;
+}
+
+.umami-mermaid-namespace-row input[type="checkbox"] {
+  width: 12px;
+  height: 12px;
+  margin: 0;
+}
+
+.umami-mermaid-namespace-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.umami-mermaid-namespace-row-actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: auto;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 120ms ease;
+}
+
+.umami-mermaid-namespace-row:hover .umami-mermaid-namespace-row-actions,
+.umami-mermaid-namespace-row:focus-within .umami-mermaid-namespace-row-actions {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.umami-mermaid-namespace-row-action {
+  color: var(--text-accent);
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.umami-mermaid-namespace-row-action:hover {
+  color: var(--text-accent-hover);
+}
+
+.umami-mermaid-toolbar-button {
+  width: 28px;
+  height: 28px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  background: var(--background-primary);
+  color: var(--text-normal);
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 1;
+  padding: 0;
+}
+
+.umami-mermaid-text-button {
+  width: auto;
+  min-width: 52px;
+  padding: 0 8px;
+  font-size: 12px;
+  text-transform: lowercase;
+}
+
+.umami-mermaid-toolbar-button:hover {
+  background: var(--background-modifier-hover);
+}
+
+.umami-mermaid-render-root {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  box-sizing: border-box;
+  padding: 0;
+  flex: 0 0 auto;
+}
+
+.umami-mermaid-render-root .mermaid {
+  width: 100%;
+  max-width: 100%;
+}
+
+.umami-mermaid-render-root svg {
+  display: block;
+  width: 100% !important;
+  max-width: 100%;
+  height: auto !important;
+}
+
+.umami-mermaid-empty,
+.umami-mermaid-error {
+  padding: 16px;
+  white-space: pre-wrap;
+}
+
+.umami-mermaid-empty {
+  color: var(--text-muted);
+}
+
+.umami-mermaid-error {
+  color: var(--text-error);
+  font-family: var(--font-monospace);
+}
+
+.umami-mermaid-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 16px;
+}

@@ -1,0 +1,9 @@
+{
+  "id": "umami-mermaid",
+  "name": "Umami Mermaid",
+  "version": "0.1.0",
+  "minAppVersion": "1.6.0",
+  "description": "Open .mermaid files as live Mermaid diagrams that fill the pane width.",
+  "author": "Peter @ weee!",
+  "isDesktopOnly": false
+}
