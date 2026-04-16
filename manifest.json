@@ -1,9 +1,9 @@
 {
-  "id": "umami-mermaid",
-  "name": "Umami Mermaid",
+  "id": "mermaid-classes",
+  "name": "Mermaid Classes View",
   "version": "0.1.0",
   "minAppVersion": "1.6.0",
-  "description": "Open .mermaid files as live Mermaid diagrams that fill the pane width.",
-  "author": "Peter @ weee!",
+  "description": "Open .mermaid files as live Mermaid diagrams that fill the pane width. Turn namespaces on and off if you are using Mermaid classes",
+  "author": "Peter Laxalt",
   "isDesktopOnly": false
 }
